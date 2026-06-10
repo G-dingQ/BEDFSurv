@@ -1,0 +1,34 @@
+# Data files (too large for GitHub, use DVC or separate storage)
+BRCA/*.csv
+
+# Compiled Cython binaries
+*.pyd
+*.so
+cython_utils/*.c
+
+# Build artifacts
+build/
+__pycache__/
+*.pyc
+*.pyo
+
+# Model and database files
+best_model.pth
+survival_study.db
+
+# Training logs
+Cox_Result_lr5e-05/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Optuna
+optuna-journal.log

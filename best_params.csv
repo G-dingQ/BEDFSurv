@@ -1,0 +1,2 @@
+RNASeq_lr,miRNA_lr,caf_lr,GCN_lr,weight_decay,population_size,sigma,es_lr,elite_ratio,dim,RNASeq_reduction,miRNA_reduction,k,train_scale_factor,val_scale_factor,RNASeq_num_heads,miRNA_num_heads,caf_num_heads
+5.133873464062489e-05,2.029825913287308e-06,5.73292912177006e-05,0.001849367380857933,0.0005031837790748879,82,0.2972838015983489,0.16137491805347987,0.15883131273090367,150,15,4,12,0.1298820813384242,0.17891338729847672,8,4,8
